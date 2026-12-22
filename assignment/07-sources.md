@@ -1,0 +1,13 @@
+# 3. Рекомендовані джерела
+
+1. National Institute of Standards and Technology. *Module-Lattice-Based Key-Encapsulation Mechanism Standard.* Federal Information Processing Standards Publication (FIPS) 203, Gaithersburg, MD, USA, Aug. 2024, doi: [10.6028/NIST.FIPS.203](https://doi.org/10.6028/NIST.FIPS.203).
+2. National Institute of Standards and Technology. *Module-Lattice-Based Digital Signature Standard.* Federal Information Processing Standards Publication (FIPS) 204, Gaithersburg, MD, USA, Aug. 2024, doi: [10.6028/NIST.FIPS.204](https://doi.org/10.6028/NIST.FIPS.204).
+3. O. Regev. «On lattices, learning with errors, random linear codes, and cryptography,» *J. ACM*, vol. 56, no. 6, pp. 1–40, Sep. 2009, Art. no. 34, doi: [10.1145/1568318.1568324](https://doi.org/10.1145/1568318.1568324).
+4. V. Lyubashevsky. «Fiat-Shamir with aborts: Applications to lattice and factoring-based signatures,» in *Advances in Cryptology – ASIACRYPT 2009*, M. Matsui, Ed., Lecture Notes in Computer Science, vol. 5912. Berlin, Heidelberg, Germany: Springer, 2009, pp. 598–616, doi: [10.1007/978-3-642-10366-7_35](https://doi.org/10.1007/978-3-642-10366-7_35).
+5. E. Fujisaki and T. Okamoto. «Secure integration of asymmetric and symmetric encryption schemes,» *J. Cryptol.*, vol. 26, no. 1, pp. 80–101, Jan. 2013, doi: [10.1007/s00145-011-9114-1](https://doi.org/10.1007/s00145-011-9114-1).
+6. R. Avanzi et al. «CRYSTALS-Kyber: Algorithm Specifications and Supporting Documentation (version 3.02),» NIST PQC Round 3 Submission, Aug. 2021. https://pq-crystals.org/kyber/resources.shtml
+7. L. Ducas et al. «CRYSTALS-Dilithium: Algorithm Specifications and Supporting Documentation (version 3.1),» NIST PQC Round 3 Submission, Feb. 2021. https://pq-crystals.org/dilithium/resources.shtml
+8. M. R. Albrecht, R. Player, and S. Scott. «On the concrete hardness of learning with errors,» *J. Math. Cryptol.*, vol. 9, no. 3, pp. 169–203, Oct. 2015, doi: [10.1515/jmc-2015-0016](https://doi.org/10.1515/jmc-2015-0016). (*Lattice Estimator*: https://github.com/malb/lattice-estimator)
+9. D. J. Bernstein et al. «KyberSlash: Exploiting secret-dependent division timings in Kyber implementations,» Dec. 2023. https://kyberslash.cr.yp.to/
+10. National Institute of Standards and Technology. *Automated Cryptographic Validation Protocol (ACVP) Server: Test Vectors for FIPS 203 and FIPS 204*, GitHub repository: https://github.com/usnistgov/ACVP-Server
+11. O. Reparaz, J. Balasch, and I. Verbauwhede. «Dude, is my code constant time?,» in *Proc. Design, Automation & Test in Europe Conf. & Exhib. (DATE)*, Lausanne, Switzerland, Mar. 2017, pp. 1697–1702, doi: [10.23919/DATE.2017.7927267](https://doi.org/10.23919/DATE.2017.7927267).
